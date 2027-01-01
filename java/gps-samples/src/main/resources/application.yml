@@ -1,0 +1,15 @@
+spring:
+  main:
+    web-application-type: none
+    banner-mode: "off"
+
+gps:
+  kafka:
+    bootstrap-servers: 127.0.0.1:9092
+  rabbitmq:
+    # 与 EasyNetQ 的连接串格式相同
+    connection-string: host=172.16.19.120
+
+logging:
+  level:
+    org.apache.kafka: warn
