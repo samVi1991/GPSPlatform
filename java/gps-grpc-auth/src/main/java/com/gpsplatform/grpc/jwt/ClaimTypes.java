@@ -1,0 +1,88 @@
+package com.gpsplatform.grpc.jwt;
+
+import java.util.Map;
+
+/** JWT 短名称到 .NET ClaimTypes 的映射，取自 System.IdentityModel.Tokens.Jwt 5.2.4 的默认入站映射表。 */
+final class ClaimTypes {
+
+    private static final Map<String, String> INBOUND = Map.ofEntries(
+            Map.entry("actort", "http://schemas.xmlsoap.org/ws/2009/09/identity/claims/actor"),
+            Map.entry("birthdate", "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/dateofbirth"),
+            Map.entry("email", "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/emailaddress"),
+            Map.entry("family_name", "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/surname"),
+            Map.entry("gender", "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/gender"),
+            Map.entry("given_name", "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/givenname"),
+            Map.entry("nameid", "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/nameidentifier"),
+            Map.entry("sub", "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/nameidentifier"),
+            Map.entry("website", "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/webpage"),
+            Map.entry("unique_name", "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/name"),
+            Map.entry("oid", "http://schemas.microsoft.com/identity/claims/objectidentifier"),
+            Map.entry("scp", "http://schemas.microsoft.com/identity/claims/scope"),
+            Map.entry("tid", "http://schemas.microsoft.com/identity/claims/tenantid"),
+            Map.entry("acr", "http://schemas.microsoft.com/claims/authnclassreference"),
+            Map.entry("adfs1email", "http://schemas.xmlsoap.org/claims/EmailAddress"),
+            Map.entry("adfs1upn", "http://schemas.xmlsoap.org/claims/UPN"),
+            Map.entry("amr", "http://schemas.microsoft.com/claims/authnmethodsreferences"),
+            Map.entry("authmethod", "http://schemas.microsoft.com/ws/2008/06/identity/claims/authenticationmethod"),
+            Map.entry("certapppolicy", "http://schemas.microsoft.com/2012/12/certificatecontext/extension/applicationpolicy"),
+            Map.entry("certauthoritykeyidentifier", "http://schemas.microsoft.com/2012/12/certificatecontext/extension/authoritykeyidentifier"),
+            Map.entry("certbasicconstraints", "http://schemas.microsoft.com/2012/12/certificatecontext/extension/basicconstraints"),
+            Map.entry("certeku", "http://schemas.microsoft.com/2012/12/certificatecontext/extension/eku"),
+            Map.entry("certissuer", "http://schemas.microsoft.com/2012/12/certificatecontext/field/issuer"),
+            Map.entry("certissuername", "http://schemas.microsoft.com/2012/12/certificatecontext/field/issuername"),
+            Map.entry("certkeyusage", "http://schemas.microsoft.com/2012/12/certificatecontext/extension/keyusage"),
+            Map.entry("certnotafter", "http://schemas.microsoft.com/2012/12/certificatecontext/field/notafter"),
+            Map.entry("certnotbefore", "http://schemas.microsoft.com/2012/12/certificatecontext/field/notbefore"),
+            Map.entry("certpolicy", "http://schemas.microsoft.com/2012/12/certificatecontext/extension/certificatepolicy"),
+            Map.entry("certpublickey", "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/rsa"),
+            Map.entry("certrawdata", "http://schemas.microsoft.com/2012/12/certificatecontext/field/rawdata"),
+            Map.entry("certserialnumber", "http://schemas.microsoft.com/ws/2008/06/identity/claims/serialnumber"),
+            Map.entry("certsignaturealgorithm", "http://schemas.microsoft.com/2012/12/certificatecontext/field/signaturealgorithm"),
+            Map.entry("certsubject", "http://schemas.microsoft.com/2012/12/certificatecontext/field/subject"),
+            Map.entry("certsubjectaltname", "http://schemas.microsoft.com/2012/12/certificatecontext/extension/san"),
+            Map.entry("certsubjectkeyidentifier", "http://schemas.microsoft.com/2012/12/certificatecontext/extension/subjectkeyidentifier"),
+            Map.entry("certsubjectname", "http://schemas.microsoft.com/2012/12/certificatecontext/field/subjectname"),
+            Map.entry("certtemplateinformation", "http://schemas.microsoft.com/2012/12/certificatecontext/extension/certificatetemplateinformation"),
+            Map.entry("certtemplatename", "http://schemas.microsoft.com/2012/12/certificatecontext/extension/certificatetemplatename"),
+            Map.entry("certthumbprint", "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/thumbprint"),
+            Map.entry("certx509version", "http://schemas.microsoft.com/2012/12/certificatecontext/field/x509version"),
+            Map.entry("clientapplication", "http://schemas.microsoft.com/2012/01/requestcontext/claims/x-ms-client-application"),
+            Map.entry("clientip", "http://schemas.microsoft.com/2012/01/requestcontext/claims/x-ms-client-ip"),
+            Map.entry("clientuseragent", "http://schemas.microsoft.com/2012/01/requestcontext/claims/x-ms-client-user-agent"),
+            Map.entry("commonname", "http://schemas.xmlsoap.org/claims/CommonName"),
+            Map.entry("denyonlyprimarygroupsid", "http://schemas.microsoft.com/ws/2008/06/identity/claims/denyonlyprimarygroupsid"),
+            Map.entry("denyonlyprimarysid", "http://schemas.microsoft.com/ws/2008/06/identity/claims/denyonlyprimarysid"),
+            Map.entry("denyonlysid", "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/denyonlysid"),
+            Map.entry("devicedispname", "http://schemas.microsoft.com/2012/01/devicecontext/claims/displayname"),
+            Map.entry("deviceid", "http://schemas.microsoft.com/2012/01/devicecontext/claims/identifier"),
+            Map.entry("deviceismanaged", "http://schemas.microsoft.com/2012/01/devicecontext/claims/ismanaged"),
+            Map.entry("deviceostype", "http://schemas.microsoft.com/2012/01/devicecontext/claims/ostype"),
+            Map.entry("deviceosver", "http://schemas.microsoft.com/2012/01/devicecontext/claims/osversion"),
+            Map.entry("deviceowner", "http://schemas.microsoft.com/2012/01/devicecontext/claims/userowner"),
+            Map.entry("deviceregid", "http://schemas.microsoft.com/2012/01/devicecontext/claims/registrationid"),
+            Map.entry("endpointpath", "http://schemas.microsoft.com/2012/01/requestcontext/claims/x-ms-endpoint-absolute-path"),
+            Map.entry("forwardedclientip", "http://schemas.microsoft.com/2012/01/requestcontext/claims/x-ms-forwarded-client-ip"),
+            Map.entry("group", "http://schemas.xmlsoap.org/claims/Group"),
+            Map.entry("groupsid", "http://schemas.microsoft.com/ws/2008/06/identity/claims/groupsid"),
+            Map.entry("idp", "http://schemas.microsoft.com/identity/claims/identityprovider"),
+            Map.entry("insidecorporatenetwork", "http://schemas.microsoft.com/ws/2012/01/insidecorporatenetwork"),
+            Map.entry("isregistereduser", "http://schemas.microsoft.com/2012/01/devicecontext/claims/isregistereduser"),
+            Map.entry("ppid", "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/privatepersonalidentifier"),
+            Map.entry("primarygroupsid", "http://schemas.microsoft.com/ws/2008/06/identity/claims/primarygroupsid"),
+            Map.entry("primarysid", "http://schemas.microsoft.com/ws/2008/06/identity/claims/primarysid"),
+            Map.entry("proxy", "http://schemas.microsoft.com/2012/01/requestcontext/claims/x-ms-proxy"),
+            Map.entry("pwdchgurl", "http://schemas.microsoft.com/ws/2012/01/passwordchangeurl"),
+            Map.entry("pwdexpdays", "http://schemas.microsoft.com/ws/2012/01/passwordexpirationdays"),
+            Map.entry("pwdexptime", "http://schemas.microsoft.com/ws/2012/01/passwordexpirationtime"),
+            Map.entry("relyingpartytrustid", "http://schemas.microsoft.com/2012/01/requestcontext/claims/relyingpartytrustid"),
+            Map.entry("role", "http://schemas.microsoft.com/ws/2008/06/identity/claims/role"),
+            Map.entry("roles", "http://schemas.microsoft.com/ws/2008/06/identity/claims/role"),
+            Map.entry("upn", "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/upn"),
+            Map.entry("winaccountname", "http://schemas.microsoft.com/ws/2008/06/identity/claims/windowsaccountname"));
+
+    private ClaimTypes() {}
+
+    static String map(String name) {
+        return INBOUND.getOrDefault(name, name);
+    }
+}

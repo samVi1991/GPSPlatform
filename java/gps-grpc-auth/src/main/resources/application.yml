@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: gps-grpc-auth
+  main:
+    web-application-type: none
+    banner-mode: "off"
+
+gps:
+  grpc:
+    port: 15500
+  jwt:
+    # 示例密钥与 C# 版相同，部署时必须用环境变量 GPS_JWT_SECRET_KEY 换成自己的
+    secret-key: "1111111111111111"
+    issuer: smallchi
+    audience: smallchi
+
+logging:
+  file:
+    name: ${LOG_DIR:./logs}/gps-grpc-auth.log
