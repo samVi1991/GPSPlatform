@@ -1,0 +1,21 @@
+spring:
+  application:
+    name: gps-jt808-gateway
+  main:
+    web-application-type: none
+    banner-mode: "off"
+
+jt808:
+  tcp-port: 12808
+  udp-port: 12818
+  web-api-port: 12828
+  # 来自这些地址（ip:port）的 TCP 连接只接收、不应答
+  forwarding-remote-address: []
+
+gps:
+  kafka:
+    bootstrap-servers: 192.168.2.31:9092
+  dispatcher:
+    # 源包转发地址。文件存在时以文件为准，修改文件后不用重启
+    remote-servers: 192.168.2.227:9004
+    remote-servers-file: ./config/remote-servers.json
