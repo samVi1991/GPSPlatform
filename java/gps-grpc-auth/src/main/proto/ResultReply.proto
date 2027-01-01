@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+package GPS.ServiceGrpcBase;
+
+option java_multiple_files = true;
+option java_package = "com.gpsplatform.grpc.proto";
+
+message ResultReply {
+    enum StatusCode {
+        Success = 0;
+        Failure = 1;
+        Unauthorized = 2;
+        InnerError = 3;
+    }
+    StatusCode Code = 1;
+    string Msg = 2;
+}

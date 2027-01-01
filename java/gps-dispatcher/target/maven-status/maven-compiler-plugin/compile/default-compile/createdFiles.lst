@@ -1,0 +1,3 @@
+com/gpsplatform/dispatcher/DeviceMonitoringDispatcher.class
+com/gpsplatform/dispatcher/SourcePackageDispatcher.class
+com/gpsplatform/dispatcher/KafkaDeviceMonitoringDispatcher.class

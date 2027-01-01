@@ -1,0 +1,51 @@
+syntax = "proto3";
+
+package GPS.IdentityServer4GrpcServiceBase;
+
+option java_multiple_files = true;
+option java_package = "com.gpsplatform.grpc.proto";
+
+import "ResultReply.proto";
+
+service IdentityServer4ServiceGrpc {
+    rpc GenerateToken (GenerateTokenRequest) returns (GenerateTokenReply) {}
+    rpc VerifyToken (VerifyTokenRequest) returns (VerifyTokenReply) {}
+    rpc RefreshToken (RefreshTokenRequest) returns (RefreshTokenReply) {}
+}
+
+message GenerateTokenRequest {
+    map<string, string> Claims = 1;
+    int32 Interval = 2;
+}
+
+message GenerateTokenReply {
+    string Token = 1;
+    GPS.ServiceGrpcBase.ResultReply ResultReply = 2;
+}
+
+message VerifyTokenRequest {
+    string Token = 1;
+}
+
+enum JwtResultCode {
+    Ok = 0;
+    TokenExpires = 1;
+    TokenInvalidSignature = 2;
+    Error = 9;
+}
+
+message VerifyTokenReply {
+    map<string, string> Claims = 1;
+    JwtResultCode ResultCode = 2;
+    GPS.ServiceGrpcBase.ResultReply ResultReply = 3;
+}
+
+message RefreshTokenRequest {
+    string Token = 1;
+}
+
+message RefreshTokenReply {
+    string Token = 1;
+    JwtResultCode ResultCode = 2;
+    GPS.ServiceGrpcBase.ResultReply ResultReply = 3;
+}
