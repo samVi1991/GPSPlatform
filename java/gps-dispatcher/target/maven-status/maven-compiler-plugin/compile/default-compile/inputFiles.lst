@@ -1,0 +1,3 @@
+/workspace/java/gps-dispatcher/src/main/java/com/gpsplatform/dispatcher/DeviceMonitoringDispatcher.java
+/workspace/java/gps-dispatcher/src/main/java/com/gpsplatform/dispatcher/KafkaDeviceMonitoringDispatcher.java
+/workspace/java/gps-dispatcher/src/main/java/com/gpsplatform/dispatcher/SourcePackageDispatcher.java
