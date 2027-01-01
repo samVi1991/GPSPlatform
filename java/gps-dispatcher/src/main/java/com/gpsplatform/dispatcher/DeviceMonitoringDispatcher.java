@@ -1,10 +1,8 @@
 package com.gpsplatform.dispatcher;
 
-import java.util.concurrent.CompletableFuture;
-
-/**
- * 设备监控(点名)分发器
- */
+/** 设备监控（点名）分发器：把某台设备的报文交给监控消费者。 */
+@FunctionalInterface
 public interface DeviceMonitoringDispatcher {
-    CompletableFuture<Void> sendAsync(String deviceKey, byte[] data);
+
+    void send(String deviceKey, byte[] data);
 }
