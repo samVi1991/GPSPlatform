@@ -1,0 +1,21 @@
+spring:
+  application:
+    name: gps-websocket-server
+  main:
+    banner-mode: "off"
+
+server:
+  port: 5000
+
+gps:
+  kafka:
+    bootstrap-servers: 172.16.19.120:9092
+  websocket:
+    # 允许跨域访问的来源，支持通配符，例如 https://*.example.com
+    allowed-origins: "*"
+
+logging:
+  file:
+    name: ${LOG_DIR:./logs}/gps-websocket-server.log
+  level:
+    org.apache.kafka: warn
