@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: gps-device-monitoring
+  main:
+    web-application-type: none
+    banner-mode: "off"
+
+gps:
+  kafka:
+    bootstrap-servers: 172.16.19.120:9092
+  monitoring:
+    # 修改文件后不用重启。文件不存在时视为关闭
+    options-file: ./config/LogMonitioringOptions.json
