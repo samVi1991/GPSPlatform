@@ -1,6 +1,6 @@
 # GPS车辆监控平台
 
-> Java 版（Java 21 + Spring Boot 3 + Netty）在 [java](java/README.md) 目录，与 C# 版协议兼容。
+> Java 版（Java 21 + Spring Boot 3 + Netty）在 [GPSPlatform-Java](https://github.com/samVi1991/GPSPlatform-Java) 仓库，与 C# 版协议兼容。
 
 ## 瞎逼逼：
 
