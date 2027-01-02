@@ -1,0 +1,8 @@
+netty:
+  port: 6565
+  reader-idle-time-seconds: 60
+  online-log-interval: 1m
+
+gps:
+  dispatcher:
+    remote-servers: 172.16.19.106:8849

@@ -1,0 +1,457 @@
+{
+ "api": {
+  "empty_body": {
+   "body": "{\"Message\":\"内容为空\",\"Code\":201,\"Data\":\"Content Empty\"}",
+   "server": "JT808WebAPINetty",
+   "status": 200,
+   "type": "application/json"
+  },
+  "not_found": {
+   "body": "{\"Message\":\"没有该服务\",\"Code\":404,\"Data\":\"没有该服务\"}",
+   "server": "JT808WebAPINetty",
+   "status": 200,
+   "type": "application/json"
+  },
+  "remove_missing": {
+   "body": "{\"Message\":null,\"Code\":200,\"Data\":true}",
+   "server": "JT808WebAPINetty",
+   "status": 200,
+   "type": "application/json"
+  },
+  "remove_shared": {
+   "body": "{\"Message\":null,\"Code\":200,\"Data\":true}",
+   "server": "JT808WebAPINetty",
+   "status": 200,
+   "type": "application/json"
+  },
+  "send_offline": {
+   "body": "{\"Message\":\"offline\",\"Code\":200,\"Data\":false}",
+   "server": "JT808WebAPINetty",
+   "status": 200,
+   "type": "application/json"
+  },
+  "send_online": {
+   "body": "{\"Message\":null,\"Code\":200,\"Data\":true}",
+   "server": "JT808WebAPINetty",
+   "status": 200,
+   "type": "application/json"
+  },
+  "send_shared_channel": {
+   "body": "{\"Message\":\"not support transmit data send.\",\"Code\":200,\"Data\":false}",
+   "server": "JT808WebAPINetty",
+   "status": 200,
+   "type": "application/json"
+  },
+  "system": {
+   "body": "{\"ProcessId\":<n>,\"WorkingSet64\":<n>,\"PeakWorkingSet64\":<n>,\"PrivateMemorySize64\":<n>,\"CPUTotalProcessorTime\":\"<span>\"}",
+   "server": "JT808WebAPINetty",
+   "status": 200,
+   "type": "application/json"
+  },
+  "tcp_counter": {
+   "body": "{\"Message\":null,\"Code\":200,\"Data\":{\"MsgSuccessCount\":17,\"MsgFailCount\":2}}",
+   "server": "JT808WebAPINetty",
+   "status": 200,
+   "type": "application/json"
+  },
+  "tcp_sessions_after_close": {
+   "body": "{\"Message\":null,\"Code\":200,\"Data\":[]}",
+   "server": "JT808WebAPINetty",
+   "status": 200,
+   "type": "application/json"
+  },
+  "tcp_sessions_after_remove": {
+   "body": "{\"Message\":null,\"Code\":200,\"Data\":[{\"LastActiveTime\":\"<time>\",\"StartTime\":\"<time>\",\"TerminalPhoneNo\":\"13900000001\",\"RemoteAddressIP\":\"127.0.0.1:<port>\"}]}",
+   "server": "JT808WebAPINetty",
+   "status": 200,
+   "type": "application/json"
+  },
+  "tcp_sessions_two_phones_one_channel": {
+   "body": "{\"Message\":null,\"Code\":200,\"Data\":[{\"LastActiveTime\":\"<time>\",\"StartTime\":\"<time>\",\"TerminalPhoneNo\":\"85298765432\",\"RemoteAddressIP\":\"127.0.0.1:<port>\"},{\"LastActiveTime\":\"<time>\",\"StartTime\":\"<time>\",\"TerminalPhoneNo\":\"13812345678\",\"RemoteAddressIP\":\"127.0.0.1:<port>\"}]}",
+   "server": "JT808WebAPINetty",
+   "status": 200,
+   "type": "application/json"
+  },
+  "tcp_traffic": {
+   "body": "{\"TotalReceiveSize\":0.498046875,\"TotalSendSize\":0.25}",
+   "server": "JT808WebAPINetty",
+   "status": 200,
+   "type": "application/json"
+  },
+  "transmit_add": {
+   "body": "{\"Message\":null,\"Code\":200,\"Data\":true}",
+   "server": "JT808WebAPINetty",
+   "status": 200,
+   "type": "application/json"
+  },
+  "transmit_add_again": {
+   "body": "{\"Message\":null,\"Code\":200,\"Data\":false}",
+   "server": "JT808WebAPINetty",
+   "status": 200,
+   "type": "application/json"
+  },
+  "transmit_empty": {
+   "body": "{\"Message\":null,\"Code\":200,\"Data\":[]}",
+   "server": "JT808WebAPINetty",
+   "status": 200,
+   "type": "application/json"
+  },
+  "transmit_list": {
+   "body": "{\"Message\":null,\"Code\":200,\"Data\":[\"10.0.0.9:6565\"]}",
+   "server": "JT808WebAPINetty",
+   "status": 200,
+   "type": "application/json"
+  },
+  "transmit_remove": {
+   "body": "{\"Message\":null,\"Code\":200,\"Data\":true}",
+   "server": "JT808WebAPINetty",
+   "status": 200,
+   "type": "application/json"
+  },
+  "transmit_remove_again": {
+   "body": "{\"Message\":null,\"Code\":200,\"Data\":false}",
+   "server": "JT808WebAPINetty",
+   "status": 200,
+   "type": "application/json"
+  },
+  "udp_counter": {
+   "body": "{\"Message\":null,\"Code\":200,\"Data\":{\"MsgSuccessCount\":13,\"MsgFailCount\":2}}",
+   "server": "JT808WebAPINetty",
+   "status": 200,
+   "type": "application/json"
+  },
+  "udp_remove": {
+   "body": "{\"Message\":null,\"Code\":200,\"Data\":true}",
+   "server": "JT808WebAPINetty",
+   "status": 200,
+   "type": "application/json"
+  },
+  "udp_send_online": {
+   "body": "{\"Message\":null,\"Code\":200,\"Data\":true}",
+   "server": "JT808WebAPINetty",
+   "status": 200,
+   "type": "application/json"
+  },
+  "udp_sessions": {
+   "body": "{\"Message\":null,\"Code\":200,\"Data\":[{\"LastActiveTime\":\"<time>\",\"StartTime\":\"<time>\",\"TerminalPhoneNo\":\"85298765432\",\"RemoteAddressIP\":\"[::ffff:127.0.0.1]:<port>\"},{\"LastActiveTime\":\"<time>\",\"StartTime\":\"<time>\",\"TerminalPhoneNo\":\"13812345678\",\"RemoteAddressIP\":\"[::ffff:127.0.0.1]:<port>\"}]}",
+   "server": "JT808WebAPINetty",
+   "status": 200,
+   "type": "application/json"
+  },
+  "udp_traffic": {
+   "body": "{\"TotalReceiveSize\":0.4755859375,\"TotalSendSize\":0.171875}",
+   "server": "JT808WebAPINetty",
+   "status": 200,
+   "type": "application/json"
+  }
+ },
+ "forwarded": "7e0100002e013812345678000a00280032313132333435736d616c6c6368693132333435363738393061624944313233343501d4c1413132333435497e7e0102000c013812345678000b4a31333831323334353637384d7e7e00020000013812345678007d024d7e7e02000026013812345678007d01000000010000000200ba7f0e07e4f11c0028003c00001810151010100104000000640202007d01ab7e7e0704002b013812345678000c0001010026000000010000000200ba7f0e07e4f11c0028003c00001810151010100104000000640202007d01f07e7e09000005013812345678000d4101027d027d01717e7e07050013013812345678000e00011010100304000000010102030405060708317e7e08010026013812345678000f000000000000000000000000000000000000000000000000000000000000000000000000ffd8367e7e080120030138123456780010000300020102030a7e7e0001000501381234567800110001810300a77e7e010400030138123456780012000100247e7e0f0100010138123456780013012c7e7e020000260138123456780014000000010000000200ba7f0e07e4f11c0028003c00001810151010100104000000640202007d013d7e7e000200000138123456780015267e7e020000260138123456780016000000010000000200ba7f0e07e4f11c0028003c00001810151010100104000000640202007d01c07e7e000200000852987654320017c77e7e0003000001381234567800182a7e7e0002000001381234567800192a7e7e0002000001390000000100013a7e7e0100002e013812345678000a00280032313132333435736d616c6c6368693132333435363738393061624944313233343501d4c1413132333435497e7e0102000c013812345678000b4a31333831323334353637384d7e7e00020000013812345678007d024d7e7e02000026013812345678007d01000000010000000200ba7f0e07e4f11c0028003c00001810151010100104000000640202007d01ab7e7e0704002b013812345678000c0001010026000000010000000200ba7f0e07e4f11c0028003c00001810151010100104000000640202007d01f07e7e09000005013812345678000d4101027d027d01717e7e07050013013812345678000e00011010100304000000010102030405060708317e7e08010026013812345678000f000000000000000000000000000000000000000000000000000000000000000000000000ffd8367e7e080120030138123456780010000300020102030a7e7e0001000501381234567800110001810300a77e7e010400030138123456780012000100247e7e0f0100010138123456780013012c7e7e020000260138123456780014000000010000000200ba7f0e07e4f11c0028003c00001810151010100104000000640202007d013d7e7e000200000852987654320017c77e7e0003000001381234567800182a7e",
+ "kafka": {
+  "messages": [
+   {
+    "key": null,
+    "partition": null,
+    "topic": "JT808SessionOffline",
+    "value": "85298765432,13812345678"
+   },
+   {
+    "key": null,
+    "partition": null,
+    "topic": "JT808SessionOffline",
+    "value": "13900000001"
+   },
+   {
+    "key": null,
+    "partition": null,
+    "topic": "JT808SessionOnline",
+    "value": "13812345678"
+   },
+   {
+    "key": null,
+    "partition": null,
+    "topic": "JT808SessionOnline",
+    "value": "85298765432"
+   },
+   {
+    "key": null,
+    "partition": null,
+    "topic": "JT808SessionOnline",
+    "value": "13900000001"
+   },
+   {
+    "key": null,
+    "partition": null,
+    "topic": "JT808SessionOnline",
+    "value": "13812345678"
+   },
+   {
+    "key": null,
+    "partition": null,
+    "topic": "JT808SessionOnline",
+    "value": "85298765432"
+   },
+   {
+    "key": "2",
+    "partition": 2,
+    "topic": "jt808",
+    "value": "7e000200000852987654320017c77e"
+   },
+   {
+    "key": "2",
+    "partition": 2,
+    "topic": "jt808",
+    "value": "7e000200000852987654320017c77e"
+   },
+   {
+    "key": "2",
+    "partition": 4,
+    "topic": "jt808",
+    "value": "7e0002000001390000000100013a7e"
+   },
+   {
+    "key": "256",
+    "partition": 5,
+    "topic": "jt808",
+    "value": "7e0100002e013812345678000a00280032313132333435736d616c6c6368693132333435363738393061624944313233343501d4c1413132333435497e"
+   },
+   {
+    "key": "258",
+    "partition": 5,
+    "topic": "jt808",
+    "value": "7e0102000c013812345678000b4a31333831323334353637384d7e"
+   },
+   {
+    "key": "2",
+    "partition": 5,
+    "topic": "jt808",
+    "value": "7e00020000013812345678007d024d7e"
+   },
+   {
+    "key": "512",
+    "partition": 5,
+    "topic": "jt808",
+    "value": "7e02000026013812345678007d01000000010000000200ba7f0e07e4f11c0028003c00001810151010100104000000640202007d01ab7e"
+   },
+   {
+    "key": "1796",
+    "partition": 5,
+    "topic": "jt808",
+    "value": "7e0704002b013812345678000c0001010026000000010000000200ba7f0e07e4f11c0028003c00001810151010100104000000640202007d01f07e"
+   },
+   {
+    "key": "2304",
+    "partition": 5,
+    "topic": "jt808",
+    "value": "7e09000005013812345678000d4101027d027d01717e"
+   },
+   {
+    "key": "1",
+    "partition": 5,
+    "topic": "jt808",
+    "value": "7e0001000501381234567800110001810300a77e"
+   },
+   {
+    "key": "2",
+    "partition": 5,
+    "topic": "jt808",
+    "value": "7e000200000138123456780015267e"
+   },
+   {
+    "key": "512",
+    "partition": 5,
+    "topic": "jt808",
+    "value": "7e020000260138123456780016000000010000000200ba7f0e07e4f11c0028003c00001810151010100104000000640202007d01c07e"
+   },
+   {
+    "key": "3",
+    "partition": 5,
+    "topic": "jt808",
+    "value": "7e0003000001381234567800182a7e"
+   },
+   {
+    "key": "2",
+    "partition": 5,
+    "topic": "jt808",
+    "value": "7e0002000001381234567800192a7e"
+   },
+   {
+    "key": "256",
+    "partition": 5,
+    "topic": "jt808",
+    "value": "7e0100002e013812345678000a00280032313132333435736d616c6c6368693132333435363738393061624944313233343501d4c1413132333435497e"
+   },
+   {
+    "key": "258",
+    "partition": 5,
+    "topic": "jt808",
+    "value": "7e0102000c013812345678000b4a31333831323334353637384d7e"
+   },
+   {
+    "key": "2",
+    "partition": 5,
+    "topic": "jt808",
+    "value": "7e00020000013812345678007d024d7e"
+   },
+   {
+    "key": "512",
+    "partition": 5,
+    "topic": "jt808",
+    "value": "7e02000026013812345678007d01000000010000000200ba7f0e07e4f11c0028003c00001810151010100104000000640202007d01ab7e"
+   },
+   {
+    "key": "1796",
+    "partition": 5,
+    "topic": "jt808",
+    "value": "7e0704002b013812345678000c0001010026000000010000000200ba7f0e07e4f11c0028003c00001810151010100104000000640202007d01f07e"
+   },
+   {
+    "key": "2304",
+    "partition": 5,
+    "topic": "jt808",
+    "value": "7e09000005013812345678000d4101027d027d01717e"
+   },
+   {
+    "key": "1",
+    "partition": 5,
+    "topic": "jt808",
+    "value": "7e0001000501381234567800110001810300a77e"
+   },
+   {
+    "key": "3",
+    "partition": 5,
+    "topic": "jt808",
+    "value": "7e0003000001381234567800182a7e"
+   }
+  ],
+  "partitions": 8
+ },
+ "tcp": {
+  "after_remove": {
+   "reply": "|closed"
+  },
+  "auth_0102": {
+   "reply": "7e800100050138123456780002000b010200bf7e",
+   "sent": "7e0102000c013812345678000b4a31333831323334353637384d7e"
+  },
+  "bad_checksum": {
+   "reply": "",
+   "sent": "7e020000260138123456780014000000010000000200ba7f0e07e4f11c0028003c00001810151010100104000000640202007d013d7e"
+  },
+  "batch_0704": {
+   "reply": "7e800100050138123456780005000c070400bf7e",
+   "sent": "7e0704002b013812345678000c0001010026000000010000000200ba7f0e07e4f11c0028003c00001810151010100104000000640202007d01f07e"
+  },
+  "can_0705": {
+   "reply": "",
+   "sent": "7e07050013013812345678000e00011010100304000000010102030405060708317e"
+  },
+  "downlink_received": {
+   "reply": "7e30317e"
+  },
+  "heartbeat_0002": {
+   "reply": "7e800100050138123456780003007d02000200ca7e",
+   "sent": "7e00020000013812345678007d024d7e"
+  },
+  "location_0200": {
+   "reply": "7e800100050138123456780004007d01020000ce7e",
+   "sent": "7e02000026013812345678007d01000000010000000200ba7f0e07e4f11c0028003c00001810151010100104000000640202007d01ab7e"
+  },
+  "logout_0003": {
+   "reply": "7e80010005013812345678000a0018000300a47e",
+   "sent": "7e0003000001381234567800182a7e"
+  },
+  "media_0801": {
+   "reply": "",
+   "sent": "7e08010026013812345678000f000000000000000000000000000000000000000000000000000000000000000000000000ffd8367e"
+  },
+  "media_0801_split": {
+   "reply": "",
+   "sent": "7e080120030138123456780010000300020102030a7e"
+  },
+  "other_phone_hk": {
+   "reply": "7e80010005085298765432000900170002004a7e",
+   "sent": "7e000200000852987654320017c77e"
+  },
+  "passthrough_0900": {
+   "reply": "7e800100050138123456780006000d090000b77e",
+   "sent": "7e09000005013812345678000d4101027d027d01717e"
+  },
+  "register_0100": {
+   "reply": "7e8100000f0138123456780001000a004a3133383132333435363738cc7e",
+   "sent": "7e0100002e013812345678000a00280032313132333435736d616c6c6368693132333435363738393061624944313233343501d4c1413132333435497e"
+  },
+  "second_terminal": {
+   "reply": "7e80010005013900000001000c0001000200b27e"
+  },
+  "split_write": {
+   "reply": "7e80010005013812345678000b0019000200a57e",
+   "sent": "7e0002000001381234567800192a7e"
+  },
+  "terminal_reply_0001": {
+   "reply": "",
+   "sent": "7e0001000501381234567800110001810300a77e"
+  },
+  "two_in_one_write": {
+   "reply": "7e8001000501381234567800070015000200a57e7e8001000501381234567800080016020000a97e",
+   "sent": "7e000200000138123456780015267e7e020000260138123456780016000000010000000200ba7f0e07e4f11c0028003c00001810151010100104000000640202007d01c07e"
+  },
+  "unhandled_0104": {
+   "reply": "",
+   "sent": "7e010400030138123456780012000100247e"
+  },
+  "unknown_0F01": {
+   "reply": "",
+   "sent": "7e0f0100010138123456780013012c7e"
+  }
+ },
+ "udp": {
+  "auth_0102": {
+   "reply": "7e80010005013812345678000e000b010200b37e"
+  },
+  "bad_checksum": {
+   "reply": ""
+  },
+  "batch_0704": {
+   "reply": "7e800100050138123456780011000c070400ab7e"
+  },
+  "can_0705": {
+   "reply": ""
+  },
+  "downlink_received": {
+   "reply": "7e30317e"
+  },
+  "heartbeat_0002": {
+   "reply": "7e80010005013812345678000f007d02000200c67e"
+  },
+  "location_0200": {
+   "reply": "7e800100050138123456780010007d01020000da7e"
+  },
+  "logout_0003": {
+   "reply": "7e8001000501381234567800140018000300ba7e"
+  },
+  "media_0801": {
+   "reply": ""
+  },
+  "media_0801_split": {
+   "reply": ""
+  },
+  "other_phone_hk": {
+   "reply": "7e8001000508529876543200130017000200507e"
+  },
+  "passthrough_0900": {
+   "reply": "7e800100050138123456780012000d090000a37e"
+  },
+  "register_0100": {
+   "reply": "7e8100000f013812345678000d000a004a3133383132333435363738c07e"
+  },
+  "terminal_reply_0001": {
+   "reply": ""
+  },
+  "unhandled_0104": {
+   "reply": ""
+  },
+  "unknown_0F01": {
+   "reply": ""
+  }
+ }
+}

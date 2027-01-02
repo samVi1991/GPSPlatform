@@ -1,0 +1,9 @@
+body { margin: 0; background: #f4f6f8; color: #1f2933; font: 16px/1.5 system-ui, "PingFang SC", "Microsoft YaHei", sans-serif; }
+main { max-width: 720px; margin: 40px auto; padding: 24px 32px; background: #fff; border-radius: 12px; box-shadow: 0 2px 12px rgb(0 0 0 / 8%); }
+h1 { margin: 0 0 16px; font-size: 22px; }
+form { display: flex; gap: 12px; align-items: center; margin-bottom: 12px; }
+input { width: 260px; padding: 8px 10px; border: 1px solid #9aa5b1; border-radius: 6px; font: inherit; }
+button { padding: 8px 18px; border: 0; border-radius: 6px; background: #0b69c7; color: #fff; font: inherit; cursor: pointer; }
+button:disabled { background: #cbd2d9; cursor: default; }
+#messagesList { min-height: 160px; margin: 16px 0 0; padding: 12px; list-style: none; background: #f4f6f8; border-radius: 8px; }
+#messagesList li { padding: 4px 0; overflow-wrap: anywhere; }

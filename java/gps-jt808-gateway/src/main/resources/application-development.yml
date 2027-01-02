@@ -1,0 +1,5 @@
+gps:
+  kafka:
+    bootstrap-servers: 172.16.19.120:9092
+  dispatcher:
+    remote-servers: 172.16.19.106:8849

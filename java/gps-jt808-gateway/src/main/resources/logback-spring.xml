@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+    <include resource="org/springframework/boot/logging/logback/defaults.xml"/>
+    <include resource="org/springframework/boot/logging/logback/console-appender.xml"/>
+    <property name="DIR" value="${LOG_DIR:-./logs}"/>
+    <property name="LEVEL" value="${LOG_LEVEL:-INFO}"/>
+
+    <!-- 每类日志一个目录，按天一个文件 -->
+    <appender name="MESSAGE" class="ch.qos.logback.core.rolling.RollingFileAppender">
+        <rollingPolicy class="ch.qos.logback.core.rolling.TimeBasedRollingPolicy">
+            <fileNamePattern>${DIR}/JT808MessageHandler/%d{yyyy-MM-dd}.log</fileNamePattern>
+        </rollingPolicy>
+        <encoder><pattern>${FILE_LOG_PATTERN}</pattern></encoder>
+    </appender>
+    <appender name="DISPATCHER" class="ch.qos.logback.core.rolling.RollingFileAppender">
+        <rollingPolicy class="ch.qos.logback.core.rolling.TimeBasedRollingPolicy">
+            <fileNamePattern>${DIR}/TcpSourcePackageDispatcher/%d{yyyy-MM-dd}.log</fileNamePattern>
+        </rollingPolicy>
+        <encoder><pattern>${FILE_LOG_PATTERN}</pattern></encoder>
+    </appender>
+    <appender name="GATEWAY" class="ch.qos.logback.core.rolling.RollingFileAppender">
+        <rollingPolicy class="ch.qos.logback.core.rolling.TimeBasedRollingPolicy">
+            <fileNamePattern>${DIR}/Gateway/%d{yyyy-MM-dd}.log</fileNamePattern>
+        </rollingPolicy>
+        <encoder><pattern>${FILE_LOG_PATTERN}</pattern></encoder>
+    </appender>
+
+    <logger name="com.gpsplatform" level="${LEVEL}"/>
+    <!-- DEBUG 级别会记录每个报文的原文 -->
+    <logger name="com.gpsplatform.jt808.gateway.message.JT808MessageHandler" additivity="false">
+        <appender-ref ref="MESSAGE"/>
+        <appender-ref ref="CONSOLE"/>
+    </logger>
+    <logger name="com.gpsplatform.dispatcher" additivity="false">
+        <appender-ref ref="DISPATCHER"/>
+        <appender-ref ref="CONSOLE"/>
+    </logger>
+    <logger name="org.apache.kafka" level="WARN"/>
+    <root level="INFO">
+        <appender-ref ref="GATEWAY"/>
+        <appender-ref ref="CONSOLE"/>
+    </root>
+</configuration>

@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: gps-location-service
+  main:
+    web-application-type: none
+    banner-mode: "off"
+
+gps:
+  kafka:
+    bootstrap-servers: 172.16.19.120:9092
+
+logging:
+  file:
+    name: ${LOG_DIR:./logs}/gps-location-service.log
+  level:
+    org.apache.kafka: warn
