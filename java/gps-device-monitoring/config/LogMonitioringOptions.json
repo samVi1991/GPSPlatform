@@ -1,7 +1,0 @@
-{
-  "LogMonitioringOptions": {
-    "Data": "013510260001", // 设备号，以逗号隔开；all 表示全部设备
-    "MonitoringTime": 1, // 监控时长，单位小时
-    "MonitoringStatus": false // 是否开启监控，到期后自动改为 false
-  }
-}
